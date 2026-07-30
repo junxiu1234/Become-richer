@@ -1,0 +1,160 @@
+{
+  "id": "city",
+  "version": "1.0.0",
+  "meta": {
+    "title": "城市气质匹配测试",
+    "subtitle": "找到与你灵魂共鸣的城市",
+    "description": "通过 8 道生活偏好题，从节奏、气候、文化、机会四个角度找到最适合你的城市气质。",
+    "cover": "/assets/covers/city.svg",
+    "tags": ["城市", "生活", "气质"],
+    "duration": 4
+  },
+  "theme": {
+    "primaryColor": "#52c41a",
+    "layout": "card",
+    "resultLayout": "bar",
+    "background": "#f6ffed"
+  },
+  "questions": [
+    {
+      "id": "q1",
+      "type": "single",
+      "text": "你理想中的早晨是怎样的？",
+      "options": [
+        { "id": "a", "text": "在茶馆里慢悠悠地喝盖碗茶", "scores": { "score": 1 } },
+        { "id": "b", "text": "在西湖边晨跑后吃份片儿川", "scores": { "score": 2 } },
+        { "id": "c", "text": "在咖啡馆快速解决早餐赶地铁", "scores": { "score": 3 } },
+        { "id": "d", "text": "在国贸楼下买煎饼果子冲向写字楼", "scores": { "score": 4 } }
+      ]
+    },
+    {
+      "id": "q2",
+      "type": "single",
+      "text": "周末你最想做什么？",
+      "options": [
+        { "id": "a", "text": "去人民公园掏耳朵、摆龙门阵", "scores": { "score": 1 } },
+        { "id": "b", "text": "逛西溪湿地或龙井村品茶", "scores": { "score": 2 } },
+        { "id": "c", "text": "去新天地逛展、看话剧", "scores": { "score": 3 } },
+        { "id": "d", "text": "去 798 看展或三里屯聚会", "scores": { "score": 4 } }
+      ]
+    },
+    {
+      "id": "q3",
+      "type": "single",
+      "text": "你对'节奏'的偏好是？",
+      "options": [
+        { "id": "a", "text": "越慢越好，生活至上", "scores": { "score": 1 } },
+        { "id": "b", "text": "张弛有度，工作生活平衡", "scores": { "score": 2 } },
+        { "id": "c", "text": "节奏明快，效率优先", "scores": { "score": 3 } },
+        { "id": "d", "text": "越快越好，拼搏才有未来", "scores": { "score": 4 } }
+      ]
+    },
+    {
+      "id": "q4",
+      "type": "single",
+      "text": "你最看重城市的什么特质？",
+      "options": [
+        { "id": "a", "text": "烟火气与人情味", "scores": { "score": 1 } },
+        { "id": "b", "text": "自然风光与人文底蕴", "scores": { "score": 2 } },
+        { "id": "c", "text": "国际化与多元文化", "scores": { "score": 3 } },
+        { "id": "d", "text": "资源集中与机会密集", "scores": { "score": 4 } }
+      ]
+    },
+    {
+      "id": "q5",
+      "type": "single",
+      "text": "你理想的通勤方式是？",
+      "options": [
+        { "id": "a", "text": "骑共享单车穿过老街巷", "scores": { "score": 1 } },
+        { "id": "b", "text": "公交穿过绿树成荫的街道", "scores": { "score": 2 } },
+        { "id": "c", "text": "地铁准时高效抵达写字楼", "scores": { "score": 3 } },
+        { "id": "d", "text": "地铁或网约车穿越 CBD", "scores": { "score": 4 } }
+      ]
+    },
+    {
+      "id": "q6",
+      "type": "single",
+      "text": "夜晚的你更可能在做什么？",
+      "options": [
+        { "id": "a", "text": "在苍蝇馆子吃串串香摆龙门阵", "scores": { "score": 1 } },
+        { "id": "b", "text": "在运河边散步或骑行", "scores": { "score": 2 } },
+        { "id": "c", "text": "在外滩看夜景或酒吧小酌", "scores": { "score": 3 } },
+        { "id": "d", "text": "在后海谈事或三里屯蹦迪", "scores": { "score": 4 } }
+      ]
+    },
+    {
+      "id": "q7",
+      "type": "single",
+      "text": "你对'机会'的态度是？",
+      "options": [
+        { "id": "a", "text": "顺其自然，安逸最重要", "scores": { "score": 1 } },
+        { "id": "b", "text": "稳中求进，不急不躁", "scores": { "score": 2 } },
+        { "id": "c", "text": "主动出击，追求成长", "scores": { "score": 3 } },
+        { "id": "d", "text": "全力以赴，追逐顶峰", "scores": { "score": 4 } }
+      ]
+    },
+    {
+      "id": "q8",
+      "type": "single",
+      "text": "你心目中理想的薪资与生活关系是？",
+      "options": [
+        { "id": "a", "text": "够用就好，多留时间享受生活", "scores": { "score": 1 } },
+        { "id": "b", "text": "舒适生活，有一定积蓄", "scores": { "score": 2 } },
+        { "id": "c", "text": "较高收入，能支撑品质生活", "scores": { "score": 3 } },
+        { "id": "d", "text": "高收入，愿意为此牺牲时间", "scores": { "score": 4 } }
+      ]
+    }
+  ],
+  "scoring": {
+    "type": "simple-sum"
+  },
+  "results": [
+    {
+      "id": "chengdu",
+      "match": { "all": [
+        { "dim": "score", "op": ">=", "val": 8 },
+        { "dim": "score", "op": "<=", "val": 14 }
+      ]},
+      "title": "成都 - 慢生活家",
+      "summary": "你天生属于成都式的烟火人间。茶馆、火锅、摆龙门阵是你灵魂的归宿，你深谙'生活至上'的真谛，不愿为名利透支时光。",
+      "aiPrompt": "你是一位资深城市文化观察家。请基于以下测评结果，为一位匹配成都的慢生活家写一段 200-300 字的个性化城市生活建议。要求：1) 描绘成都式的慢生活场景；2) 推荐适合该用户的成都生活方式；3) 给出 1 条在该城市发展的实用建议。测试标题：{test_title}，匹配结果：{result_title}，模板摘要：{result_summary}，总分：{total_score}，用户答案：{user_answers}"
+    },
+    {
+      "id": "hangzhou",
+      "match": { "all": [
+        { "dim": "score", "op": ">=", "val": 15 },
+        { "dim": "score", "op": "<=", "val": 20 }
+      ]},
+      "title": "杭州 - 平衡行者",
+      "summary": "你与杭州的气质最为契合。你追求工作与生活的平衡，既能享受西湖的宁静，也能在互联网浪潮中稳步前行，是典型的'张弛有度'型人格。",
+      "aiPrompt": "你是一位资深城市文化观察家。请基于以下测评结果，为一位匹配杭州的平衡行者写一段 200-300 字的个性化城市生活建议。要求：1) 描绘杭州式的平衡生活场景；2) 推荐适合该用户的杭州生活方式；3) 给出 1 条在该城市发展的实用建议。测试标题：{test_title}，匹配结果：{result_title}，模板摘要：{result_summary}，总分：{total_score}，用户答案：{user_answers}"
+    },
+    {
+      "id": "shanghai",
+      "match": { "all": [
+        { "dim": "score", "op": ">=", "val": 21 },
+        { "dim": "score", "op": "<=", "val": 26 }
+      ]},
+      "title": "上海 - 国际都会客",
+      "summary": "你天生属于上海这样的国际都会。你追求效率与品质，习惯快节奏的都市生活，欣赏多元文化与国际视野，是典型的'精致进取'型人格。",
+      "aiPrompt": "你是一位资深城市文化观察家。请基于以下测评结果，为一位匹配上海的国际都会客写一段 200-300 字的个性化城市生活建议。要求：1) 描绘上海式的都市生活场景；2) 推荐适合该用户的上海生活方式；3) 给出 1 条在该城市发展的实用建议。测试标题：{test_title}，匹配结果：{result_title}，模板摘要：{result_summary}，总分：{total_score}，用户答案：{user_answers}"
+    },
+    {
+      "id": "beijing",
+      "match": { "all": [
+        { "dim": "score", "op": ">=", "val": 27 },
+        { "dim": "score", "op": "<=", "val": 32 }
+      ]},
+      "title": "北京 - 拼搏梦想家",
+      "summary": "你与北京的气质深度共鸣。你愿意为梦想全力以赴，习惯高强度的生活节奏，渴望在资源与机会的密集之地证明自己，是典型的'拼搏进取'型人格。",
+      "aiPrompt": "你是一位资深城市文化观察家。请基于以下测评结果，为一位匹配北京的拼搏梦想家写一段 200-300 字的个性化城市生活建议。要求：1) 描绘北京式的奋斗生活场景；2) 推荐适合该用户的北京生活方式；3) 给出 1 条在该城市发展的实用建议。测试标题：{test_title}，匹配结果：{result_title}，模板摘要：{result_summary}，总分：{total_score}，用户答案：{user_answers}"
+    }
+  ],
+  "ai": {
+    "provider": "qwen",
+    "model": "qwen-turbo",
+    "temperature": 0.7,
+    "maxTokens": 800,
+    "fallbackSummary": true
+  }
+}

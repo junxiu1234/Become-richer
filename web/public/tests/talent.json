@@ -1,0 +1,198 @@
+{
+  "id": "talent",
+  "version": "1.0.0",
+  "meta": {
+    "title": "职场天赋测评",
+    "subtitle": "发现你的职场潜能",
+    "description": "通过 10 道情境题，从逻辑、创意、沟通、执行、领导五个维度评估你的职场天赋结构。",
+    "cover": "/assets/covers/talent.svg",
+    "tags": ["职场", "天赋", "性格"],
+    "duration": 5
+  },
+  "theme": {
+    "primaryColor": "#1890ff",
+    "layout": "card",
+    "resultLayout": "radar",
+    "background": "#f5f7fa"
+  },
+  "questions": [
+    {
+      "id": "q1",
+      "type": "single",
+      "text": "面对一个全新的复杂项目，你的第一反应是？",
+      "options": [
+        { "id": "a", "text": "立即拆解任务，列出步骤与依赖关系", "scores": { "logic": 3, "execute": 2 } },
+        { "id": "b", "text": "构思几个不一样的切入角度", "scores": { "creative": 3, "logic": 1 } },
+        { "id": "c", "text": "找关键干系人沟通目标与边界", "scores": { "communicate": 3, "leader": 1 } },
+        { "id": "d", "text": "快速做一个最小可行版本验证", "scores": { "execute": 3, "creative": 1 } }
+      ]
+    },
+    {
+      "id": "q2",
+      "type": "single",
+      "text": "团队讨论陷入僵局时，你倾向于？",
+      "options": [
+        { "id": "a", "text": "用数据与逻辑梳理分歧点", "scores": { "logic": 3, "communicate": 1 } },
+        { "id": "b", "text": "提出新的折中或融合方案", "scores": { "creative": 3, "communicate": 1 } },
+        { "id": "c", "text": "主动调和不同意见，凝聚共识", "scores": { "communicate": 3, "leader": 1 } },
+        { "id": "d", "text": "推动先做一个决策再迭代", "scores": { "leader": 3, "execute": 1 } }
+      ]
+    },
+    {
+      "id": "q3",
+      "type": "single",
+      "text": "你最享受的工作时刻是？",
+      "options": [
+        { "id": "a", "text": "解决一个抽象难题的瞬间", "scores": { "logic": 3, "creative": 1 } },
+        { "id": "b", "text": "灵感迸发出新点子的时刻", "scores": { "creative": 3, "logic": 1 } },
+        { "id": "c", "text": "和团队一起达成共识的瞬间", "scores": { "communicate": 3, "leader": 1 } },
+        { "id": "d", "text": "看到项目如期交付的瞬间", "scores": { "execute": 3, "leader": 1 } }
+      ]
+    },
+    {
+      "id": "q4",
+      "type": "single",
+      "text": "接到一个紧急且模糊的任务，你会？",
+      "options": [
+        { "id": "a", "text": "先理清关键变量与约束", "scores": { "logic": 3, "execute": 1 } },
+        { "id": "b", "text": "头脑风暴几个可能解法", "scores": { "creative": 3, "logic": 1 } },
+        { "id": "c", "text": "迅速拉人开会同步信息", "scores": { "communicate": 3, "execute": 1 } },
+        { "id": "d", "text": "直接开干，边做边调", "scores": { "execute": 3, "creative": 1 } }
+      ]
+    },
+    {
+      "id": "q5",
+      "type": "single",
+      "text": "你认为最理想的团队角色是？",
+      "options": [
+        { "id": "a", "text": "结构化思考者，负责拆解与规划", "scores": { "logic": 3, "leader": 1 } },
+        { "id": "b", "text": "创意发动机，负责产出新想法", "scores": { "creative": 3, "communicate": 1 } },
+        { "id": "c", "text": "协作润滑剂，负责连接人与人", "scores": { "communicate": 3, "leader": 1 } },
+        { "id": "d", "text": "结果推进器，负责把事做成", "scores": { "execute": 3, "leader": 1 } }
+      ]
+    },
+    {
+      "id": "q6",
+      "type": "single",
+      "text": "在做决策时，你更依赖？",
+      "options": [
+        { "id": "a", "text": "数据、模型、逻辑推演", "scores": { "logic": 3 } },
+        { "id": "b", "text": "直觉、灵感、可能性想象", "scores": { "creative": 3 } },
+        { "id": "c", "text": "他人观点、共识、情感共鸣", "scores": { "communicate": 3 } },
+        { "id": "d", "text": "过往经验、快速试错", "scores": { "execute": 3 } }
+      ]
+    },
+    {
+      "id": "q7",
+      "type": "single",
+      "text": "面对冲突，你的处理方式是？",
+      "options": [
+        { "id": "a", "text": "用事实与逻辑判断对错", "scores": { "logic": 3, "communicate": 1 } },
+        { "id": "b", "text": "寻找创造性第三选择", "scores": { "creative": 3, "communicate": 1 } },
+        { "id": "c", "text": "倾听各方情绪并调解", "scores": { "communicate": 3, "leader": 1 } },
+        { "id": "d", "text": "果断拍板，承担后果", "scores": { "leader": 3, "execute": 1 } }
+      ]
+    },
+    {
+      "id": "q8",
+      "type": "single",
+      "text": "你最希望被同事评价为？",
+      "options": [
+        { "id": "a", "text": "思路清晰、严谨可靠", "scores": { "logic": 3 } },
+        { "id": "b", "text": "脑洞大开、点子多多", "scores": { "creative": 3 } },
+        { "id": "c", "text": "善于沟通、人缘好", "scores": { "communicate": 3 } },
+        { "id": "d", "text": "说到做到、执行力强", "scores": { "execute": 3 } }
+      ]
+    },
+    {
+      "id": "q9",
+      "type": "single",
+      "text": "带新人时，你最看重培养？",
+      "options": [
+        { "id": "a", "text": "结构化思考与问题拆解能力", "scores": { "logic": 3, "leader": 1 } },
+        { "id": "b", "text": "创新思维与跳出框架的能力", "scores": { "creative": 3, "leader": 1 } },
+        { "id": "c", "text": "同理心与跨部门协作能力", "scores": { "communicate": 3, "leader": 1 } },
+        { "id": "d", "text": "目标导向与把事做完的韧性", "scores": { "execute": 3, "leader": 1 } }
+      ]
+    },
+    {
+      "id": "q10",
+      "type": "single",
+      "text": "回顾过去一年，你最自豪的是？",
+      "options": [
+        { "id": "a", "text": "解决了一个长期未解的复杂问题", "scores": { "logic": 3 } },
+        { "id": "b", "text": "提出了被采纳的新方案或新方向", "scores": { "creative": 3 } },
+        { "id": "c", "text": "促成了重要的合作或团队共识", "scores": { "communicate": 3, "leader": 1 } },
+        { "id": "d", "text": "推动项目按期交付并落地成果", "scores": { "execute": 3, "leader": 1 } }
+      ]
+    }
+  ],
+  "scoring": {
+    "type": "multi-dimension",
+    "dimensions": [
+      { "id": "logic", "label": "逻辑思考", "weight": 1.0 },
+      { "id": "creative", "label": "创新思维", "weight": 1.0 },
+      { "id": "communicate", "label": "沟通协作", "weight": 1.0 },
+      { "id": "execute", "label": "执行落地", "weight": 1.0 },
+      { "id": "leader", "label": "领导潜质", "weight": 1.0 }
+    ]
+  },
+  "results": [
+    {
+      "id": "strategist",
+      "match": { "any": [
+        { "dim": "logic", "op": ">=", "val": 18 },
+        { "all": [
+          { "dim": "logic", "op": ">=", "val": 14 },
+          { "dim": "leader", "op": ">=", "val": 10 }
+        ]}
+      ]},
+      "title": "战略型思考者",
+      "summary": "你在逻辑思考与全局规划方面表现突出，擅长把复杂问题拆解为可执行的步骤，并能在不确定中找到清晰路径。",
+      "aiPrompt": "你是一位资深职场教练。请基于以下测评结果，为一位战略型思考者写一段 200-300 字的个性化分析与建议。要求：1) 肯定其逻辑与战略优势；2) 指出可能的盲点（如过度分析、忽视情感）；3) 给出 1 条具体可行动的成长建议。测试标题：{test_title}，匹配结果：{result_title}，模板摘要：{result_summary}，维度分数：{dimension_scores}，用户答案：{user_answers}"
+    },
+    {
+      "id": "innovator",
+      "match": { "dim": "creative", "op": ">=", "val": 18 },
+      "title": "创新型开拓者",
+      "summary": "你在创新思维方面表现突出，擅长从非常规角度看问题，能为团队带来新鲜的想法与可能性。",
+      "aiPrompt": "你是一位资深职场教练。请基于以下测评结果，为一位创新型开拓者写一段 200-300 字的个性化分析与建议。要求：1) 肯定其创意与开拓优势；2) 指出可能的盲点（如点子多但落地弱）；3) 给出 1 条具体可行动的成长建议。测试标题：{test_title}，匹配结果：{result_title}，模板摘要：{result_summary}，维度分数：{dimension_scores}，用户答案：{user_answers}"
+    },
+    {
+      "id": "collaborator",
+      "match": { "any": [
+        { "dim": "communicate", "op": ">=", "val": 18 },
+        { "dim": "leader", "op": ">=", "val": 15 }
+      ]},
+      "title": "协作型连接者",
+      "summary": "你在沟通协作与团队领导方面表现均衡，擅长连接人与人、推动共识，是团队中不可或缺的润滑剂。",
+      "aiPrompt": "你是一位资深职场教练。请基于以下测评结果，为一位协作型连接者写一段 200-300 字的个性化分析与建议。要求：1) 肯定其协作与人际优势；2) 指出可能的盲点（如回避冲突、过度迁就）；3) 给出 1 条具体可行动的成长建议。测试标题：{test_title}，匹配结果：{result_title}，模板摘要：{result_summary}，维度分数：{dimension_scores}，用户答案：{user_answers}"
+    },
+    {
+      "id": "executor",
+      "match": { "dim": "execute", "op": ">=", "val": 15 },
+      "title": "执行型实干家",
+      "summary": "你在执行落地方面表现突出，擅长把目标转化为行动，能在压力下稳定输出，是项目按期交付的保障。",
+      "aiPrompt": "你是一位资深职场教练。请基于以下测评结果，为一位执行型实干家写一段 200-300 字的个性化分析与建议。要求：1) 肯定其执行与交付优势；2) 指出可能的盲点（如忽视战略思考）；3) 给出 1 条具体可行动的成长建议。测试标题：{test_title}，匹配结果：{result_title}，模板摘要：{result_summary}，维度分数：{dimension_scores}，用户答案：{user_answers}"
+    },
+    {
+      "id": "generalist",
+      "match": { "all": [
+        { "dim": "logic", "op": ">=", "val": 3 },
+        { "dim": "creative", "op": ">=", "val": 3 },
+        { "dim": "communicate", "op": ">=", "val": 3 },
+        { "dim": "execute", "op": ">=", "val": 3 }
+      ]},
+      "title": "均衡型多面手",
+      "summary": "你在多个维度上表现均衡，没有明显短板。这种全面性让你能在不同角色间灵活切换。",
+      "aiPrompt": "你是一位资深职场教练。请基于以下测评结果，为一位均衡型多面手写一段 200-300 字的个性化分析与建议。要求：1) 肯定其均衡发展优势；2) 指出可能的盲点（如缺乏突出长板）；3) 给出 1 条具体可行动的成长建议。测试标题：{test_title}，匹配结果：{result_title}，模板摘要：{result_summary}，维度分数：{dimension_scores}，用户答案：{user_answers}"
+    }
+  ],
+  "ai": {
+    "provider": "qwen",
+    "model": "qwen-plus",
+    "temperature": 0.7,
+    "maxTokens": 800,
+    "fallbackSummary": true
+  }
+}

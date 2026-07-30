@@ -1,0 +1,22 @@
+{
+  "tests": [
+    {
+      "id": "talent",
+      "title": "职场天赋测评",
+      "subtitle": "发现你的职场潜能",
+      "description": "通过 10 道情境题，从逻辑、创意、沟通、执行、领导五个维度评估你的职场天赋结构。",
+      "cover": "/assets/covers/talent.svg",
+      "tags": ["职场", "天赋", "性格"],
+      "duration": 5
+    },
+    {
+      "id": "city",
+      "title": "城市气质匹配测试",
+      "subtitle": "找到与你灵魂共鸣的城市",
+      "description": "通过 8 道生活偏好题，从节奏、气候、文化、机会四个角度找到最适合你的城市气质。",
+      "cover": "/assets/covers/city.svg",
+      "tags": ["城市", "生活", "气质"],
+      "duration": 4
+    }
+  ]
+}

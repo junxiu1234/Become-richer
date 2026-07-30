@@ -1,0 +1,50 @@
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# 构建产物
+web/dist/
+web/dist-ssr/
+api/dist/
+*.tsbuildinfo
+
+# 环境变量（含 API Key，禁止提交）
+.env
+.env.local
+.env.*.local
+web/.env
+api/.env
+api/.env.local
+
+# Vercel
+.vercel
+
+# Cloudflare
+.wrangler
+
+# IDE
+.idea/
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+*.swp
+*.swo
+
+# 操作系统
+.DS_Store
+Thumbs.db
+
+# 日志
+*.log
+logs/
+
+# 测试覆盖率
+coverage/
+.nyc_output/
+
+# 临时文件
+*.tmp
+*.bak

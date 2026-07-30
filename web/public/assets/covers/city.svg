@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="240" viewBox="0 0 400 240">
+  <defs>
+    <linearGradient id="cityBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#52c41a"/>
+      <stop offset="100%" stop-color="#389e0d"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="240" fill="url(#cityBg)"/>
+  <!-- 城市天际线 -->
+  <g fill="#ffffff" opacity="0.9">
+    <rect x="40" y="120" width="40" height="80"/>
+    <rect x="90" y="100" width="50" height="100"/>
+    <rect x="150" y="80" width="35" height="120"/>
+    <rect x="195" y="110" width="45" height="90"/>
+    <rect x="250" y="90" width="40" height="110"/>
+    <rect x="300" y="105" width="50" height="95"/>
+  </g>
+  <!-- 太阳 -->
+  <circle cx="340" cy="50" r="22" fill="#fffbe6" opacity="0.9"/>
+  <!-- 标题 -->
+  <text x="200" y="50" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="32" font-weight="bold" fill="#ffffff" text-anchor="middle">城市气质</text>
+  <text x="200" y="80" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="16" fill="#ffffff" text-anchor="middle" opacity="0.9">找到与你共鸣的城市</text>
+</svg>

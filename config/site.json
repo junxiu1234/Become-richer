@@ -1,0 +1,11 @@
+{
+  "title": "AI 测评引擎",
+  "logo": "/assets/logo.svg",
+  "defaultTheme": {
+    "primaryColor": "#1890ff",
+    "layout": "card",
+    "resultLayout": "radar",
+    "background": "#f5f7fa"
+  },
+  "defaultAiProvider": "qwen"
+}
