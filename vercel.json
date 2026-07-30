@@ -19,8 +19,12 @@
       "dest": "api/src/adapters/vercel.ts"
     },
     {
-      "src": "/(.*)",
+      "src": "/(.*\\.(js|css|svg|png|jpg|jpeg|gif|ico|json|woff|woff2|ttf|eot))",
       "dest": "web/dist/$1"
+    },
+    {
+      "src": "/(.*)",
+      "dest": "web/dist/index.html"
     }
   ]
 }
